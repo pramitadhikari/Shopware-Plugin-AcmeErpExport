@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/platform/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
+
+    <card>
+        <title>ERP Export</title>
+
+        <select-field name="AcmeErpExport.config.mode" label="Export mode">
+            <options>
+                <option value="api">API (HTTP)</option>
+                <option value="sftp">SFTP</option>
+            </options>
+            <defaultValue>api</defaultValue>
+        </select-field>
+
+        <input-field type="text" name="AcmeErpExport.config.apiUrl" label="API URL">
+            <helpText>Example: https://erp.example.com/orders/import</helpText>
+        </input-field>
+
+        <input-field type="text" name="AcmeErpExport.config.apiToken" label="API Bearer Token">
+            <helpText>Optional bearer token sent as Authorization: Bearer &lt;token&gt;</helpText>
+        </input-field>
+
+        <input-field type="text" name="AcmeErpExport.config.sftpHost" label="SFTP host"/>
+        <input-field type="text" name="AcmeErpExport.config.sftpUser" label="SFTP user"/>
+        <input-field type="password" name="AcmeErpExport.config.sftpPassword" label="SFTP password"/>
+        <input-field type="text" name="AcmeErpExport.config.sftpRemotePath" label="SFTP remote path">
+            <helpText>Example: /inbound/orders/</helpText>
+        </input-field>
+
+        <input-field type="int" name="AcmeErpExport.config.batchSize" label="Batch size">
+            <defaultValue>25</defaultValue>
+        </input-field>
+
+        <input-field type="int" name="AcmeErpExport.config.lookbackDays" label="Lookback window (days)">
+            <defaultValue>14</defaultValue>
+        </input-field>
+    </card>
+
+</config>

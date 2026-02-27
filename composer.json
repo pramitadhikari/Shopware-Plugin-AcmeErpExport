@@ -1,0 +1,21 @@
+{
+  "name": "acme/erp-export",
+  "description": "Shopware 6 plugin: Export orders to ERP via API or SFTP on a schedule",
+  "type": "shopware-platform-plugin",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Acme\\ErpExport\\": "src/"
+    }
+  },
+  "extra": {
+    "shopware-plugin-class": "Acme\\ErpExport\\AcmeErpExport",
+    "label": {
+      "en-GB": "Acme ERP Export"
+    }
+  },
+  "require": {
+    "shopware/core": "*",
+    "shopware/administration": "*"
+  }
+}
